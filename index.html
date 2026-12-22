@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온결 인테리어 · 아파트 리모델링 견적 상담 (시연 페이지)</title>
+<meta name="description" content="우리 집 평형으로 대략 견적 범위를 보고, 30초 만에 상담을 신청하세요. 시공 전후 사례와 실내건축공사업 등록 정보를 한 장에 담았어요.">
+<meta property="og:title" content="온결 인테리어 · 30초 견적 상담">
+<meta property="og:description" content="시공 전후 사례 · 평형별 견적 범위 · 등록 업체 정보">
+<meta property="og:image" content="img/living_after.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#4b2e22;--sub:#6f5b50;--paper:#f6f1ea;--card:#fffdf9;--line:#e4d9cc;--wood:#b9793f;--deep:#2f4a3f;--warm:#f0e3d2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Gowun Dodum",sans-serif;font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+h1,h2,h3,.jua{font-family:"Jua",sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.25;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-family:"Jua";font-size:22px}
+.logo small{font-family:"Gowun Dodum";font-size:13px;color:var(--sub);margin-left:8px}
+.tel{font-family:"Jua";font-size:17px;text-decoration:none;border-bottom:2px solid var(--wood);white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:12px 0 48px}
+.hero h1{font-size:44px}
+.hero h1 em{font-style:normal;color:var(--wood)}
+.hero p{color:var(--sub);margin:16px 0 22px;max-width:30em}
+.btn{display:inline-block;font-family:"Jua";font-size:20px;background:var(--deep);color:#fff8ee;text-decoration:none;padding:15px 26px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 6px 0 #20352c}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #20352c}
+.btn.wide{width:100%;text-align:center}
+.facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:15px;color:var(--sub)}
+.facts b{font-family:"Jua";font-weight:400;color:var(--ink);font-size:18px;display:block}
+/* before/after */
+.ba{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#ddd;box-shadow:0 18px 40px rgba(75,46,34,.18);--p:50%;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.ba .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff8ee;transform:translateX(-1.5px);pointer-events:none}
+.ba .bar::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff8ee;color:var(--ink);font-size:12px;letter-spacing:2px;padding:9px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.ba .tag{position:absolute;top:12px;font-family:"Jua";font-size:14px;padding:4px 11px;border-radius:999px;pointer-events:none}
+.ba .tag.b{left:12px;background:rgba(75,46,34,.78);color:#fff8ee}
+.ba .tag.a{right:12px;background:#fff8ee;color:var(--ink)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+section{padding:54px 0}
+section h2{font-size:32px;margin-bottom:8px}
+.lead{color:var(--sub);margin:0 0 26px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
+.case h3{font-size:21px;margin:16px 4px 6px}
+.case ul{list-style:none;margin:0;padding:0 4px 4px;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:15px;color:var(--sub)}
+.case li b{color:var(--ink);font-weight:400;font-family:"Jua";margin-right:6px}
+.case blockquote{margin:12px 4px 2px;padding:10px 14px;background:var(--warm);border-radius:12px;font-size:15px}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:16px}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff8ee}
+.chips input:focus-visible+span{outline:3px solid var(--wood);outline-offset:2px}
+.range{background:var(--warm);border-radius:18px;padding:22px}
+.range .n{font-family:"Jua";font-size:34px}
+.range p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.grp{font-family:"Jua";font-size:17px}
+.reg{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:var(--deep);color:#f4ecdf;border-radius:20px;padding:24px 26px}
+.reg .seal{width:92px;height:92px;border-radius:50%;border:2px solid #cfe0d4;display:grid;place-items:center;text-align:center;font-family:"Jua";font-size:15px;line-height:1.2}
+.reg h3{font-size:22px;margin-bottom:6px}
+.reg dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:8px 0 0;font-size:15px}
+.reg dt{color:#b9cdbf}.reg dd{margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:15px;color:var(--sub)}
+.steps div::before{counter-increment:s;content:counter(s);font-family:"Jua";font-size:26px;color:var(--wood);display:block}
+.steps b{display:block;font-family:"Jua";font-weight:400;color:var(--ink);font-size:18px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;max-width:620px;margin:0 auto;box-shadow:0 14px 34px rgba(75,46,34,.10)}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form label.f{display:block;font-family:"Jua";font-size:16px;margin:14px 0 6px}
+form input[type=text],form input[type=tel],form select,form textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px}
+form input:focus,form select:focus,form textarea:focus{outline:3px solid #e6c9a6;border-color:var(--wood)}
+form .agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--sub);margin:16px 0}
+form .agree input{margin-top:5px;width:18px;height:18px}
+.msg{font-size:15px;margin-top:10px;min-height:1.4em;color:#a0402a}
+.done{text-align:center;padding:18px 6px}
+.done h3{font-size:26px;margin-bottom:8px}
+footer{padding:30px 0 110px;color:var(--sub);font-size:14px}
+.maker{background:var(--ink);color:#f6ead9;border-radius:18px;padding:20px 22px;margin-bottom:22px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.maker b{font-family:"Jua";font-weight:400;font-size:19px;display:block}
+.maker a{font-family:"Jua";background:#f6ead9;color:var(--ink);padding:10px 16px;border-radius:12px;text-decoration:none;white-space:nowrap}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,241,234,.94);backdrop-filter:blur(6px);border-top:1px solid var(--line);display:none;z-index:9}
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;gap:20px;padding-bottom:30px}
+ .hero h1{font-size:32px}
+ .hero .ba{order:-1}
+ .cases,.calc{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .reg{grid-template-columns:1fr}
+ section{padding:38px 0} section h2{font-size:26px}
+ form .row{grid-template-columns:1fr}
+ .sticky{display:block}
+ .hero .btn{display:none}
+ .logo small{display:block;margin:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">온결 인테리어<small>아파트 리모델링 · 수원</small></div>
+  <a class="tel" href="tel:0310000000">031-000-0000</a>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>20년 된 우리 집,<br><em>얼마에 어디까지</em> 바뀔까요?</h1>
+    <p>평형과 고칠 곳만 알려 주시면, 같은 평형을 시공한 사례와 견적 범위를 하루 안에 문자로 보내 드려요. 방문 실측은 그다음에 정하시면 돼요.</p>
+    <a class="btn" href="#talk">30초 견적 상담 신청</a>
+    <div class="facts">
+      <div><b>실내건축공사업 등록</b>등록 업체가 직접 시공</div>
+      <div><b>공사 뒤 1년</b>무상 하자 보수</div>
+      <div><b>사진으로 보는 공정</b>날마다 현장 사진 전달</div>
+    </div>
+  </div>
+  <div class="ba" data-ba>
+    <img src="img/living_after.jpg" alt="공사 뒤 거실: 헤링본 마루와 붙박이 TV 벽" width="1200" height="900">
+    <img class="before" src="img/living_before.jpg" alt="공사 전 거실: 누런 벽지와 낡은 장판" width="1200" height="900">
+    <span class="tag b">공사 전</span><span class="tag a">공사 뒤</span>
+    <div class="bar"></div>
+    <input type="range" min="0" max="100" value="50" aria-label="공사 전후 비교 손잡이">
+  </div>
+</div>
+</div>
+
+<section class="band">
+<div class="wrap">
+  <h2>우리 집과 같은 평형은 이렇게 바뀌었어요</h2>
+  <p class="lead">사진 가운데 손잡이를 좌우로 밀어 보세요.</p>
+  <div class="cases">
+    <article class="case">
+      <div class="ba" data-ba>
+        <img src="img/living_after.jpg" alt="34평 거실 공사 뒤" loading="lazy" width="1200" height="900">
+        <img class="before" src="img/living_before.jpg" alt="34평 거실 공사 전" loading="lazy" width="1200" height="900">
+        <span class="tag b">공사 전</span><span class="tag a">공사 뒤</span><div class="bar"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="34평 거실 전후 비교">
+      </div>
+      <h3>영통 34평 · 거실과 방 셋 전체 공사</h3>
+      <ul><li><b>기간</b>4주</li><li><b>비용</b>5,400만 원</li><li><b>바닥</b>헤링본 원목마루</li><li><b>벽</b>붙박이 TV 벽·간접 조명</li></ul>
+      <blockquote>「견적서에 자재 이름과 수량이 다 적혀 있어서, 다른 곳과 비교하기 쉬웠어요.」</blockquote>
+    </article>
+    <article class="case">
+      <div class="ba" data-ba>
+        <img src="img/kitchen_after.jpg" alt="25평 주방 공사 뒤" loading="lazy" width="1200" height="900">
+        <img class="before" src="img/kitchen_before.jpg" alt="25평 주방 공사 전" loading="lazy" width="1200" height="900">
+        <span class="tag b">공사 전</span><span class="tag a">공사 뒤</span><div class="bar"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="25평 주방 전후 비교">
+      </div>
+      <h3>매탄 25평 · 주방과 욕실 부분 공사</h3>
+      <ul><li><b>기간</b>12일</li><li><b>비용</b>1,850만 원</li><li><b>주방</b>하부장 교체·인조대리석</li><li><b>살면서</b>이사 없이 공사</li></ul>
+      <blockquote>「살면서 하는 공사라 걱정했는데, 날마다 사진을 보내 주셔서 회사에서도 볼 수 있었어요.」</blockquote>
+    </article>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <h2>평형별 대략 견적 범위</h2>
+  <p class="lead">평형과 공사 범위를 누르면 바로 보여요. 최근 시공한 집들의 실제 계약 금액으로 잡은 범위예요.</p>
+  <div class="calc">
+    <div>
+      <div class="grp" id="g1">평형</div>
+      <div class="chips" role="radiogroup" aria-labelledby="g1">
+        <label><input type="radio" name="py" value="24" checked><span>20평대</span></label>
+        <label><input type="radio" name="py" value="34"><span>30평대</span></label>
+        <label><input type="radio" name="py" value="44"><span>40평대</span></label>
+        <label><input type="radio" name="py" value="54"><span>50평 이상</span></label>
+      </div>
+      <div class="grp" id="g2">공사 범위</div>
+      <div class="chips" role="radiogroup" aria-labelledby="g2">
+        <label><input type="radio" name="sc" value="part"><span>주방·욕실만</span></label>
+        <label><input type="radio" name="sc" value="std" checked><span>전체 (기본 자재)</span></label>
+        <label><input type="radio" name="sc" value="high"><span>전체 (고급 자재·구조 변경)</span></label>
+      </div>
+    </div>
+    <div class="range" aria-live="polite">
+      <div id="rlabel" class="grp">20평대 · 전체 (기본 자재)</div>
+      <div class="n" id="rnum">2,900만 ~ 4,200만 원</div>
+      <p id="rnote">철거·목공·전기·도배·바닥·주방·욕실 2곳 포함. 샷시와 확장은 따로 계산해요.</p>
+      <p style="margin-top:14px"><a class="btn wide" href="#talk" id="rcta">이 조건으로 상담 신청</a></p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+  <div class="reg">
+    <div class="seal">실내건축<br>공사업<br>등록</div>
+    <div>
+      <h3>1,500만 원이 넘는 공사는 등록 업체만 할 수 있어요</h3>
+      <div>건설산업기본법에 따라 실내건축공사업으로 등록한 업체예요. 등록 번호는 건설산업지식정보시스템(KISCON)에서 누구나 조회할 수 있어요.</div>
+      <dl>
+        <dt>상호</dt><dd>온결 인테리어 (대표 ○○○)</dd>
+        <dt>등록 번호</dt><dd>실내건축공사업 제 0000-00-00호</dd>
+        <dt>하자 보수</dt><dd>공사 뒤 1년 무상 · 하자이행보증보험 발급</dd>
+      </dl>
+    </div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <h2>상담부터 입주까지</h2>
+  <p class="lead">첫 문자는 하루 안에 가요.</p>
+  <div class="steps">
+    <div><b>상담 신청</b>평형·고칠 곳·연락처만 남기세요.</div>
+    <div><b>사례·범위 문자</b>같은 평형 사례와 견적 범위를 보내 드려요.</div>
+    <div><b>방문 실측</b>원하실 때만. 자재 이름과 수량을 적은 견적서를 드려요.</div>
+    <div><b>공사·사진 보고</b>날마다 현장 사진, 끝난 뒤 1년 하자 보수.</div>
+  </div>
+</div>
+</section>
+
+<section class="band" id="talk">
+<div class="wrap">
+  <h2 style="text-align:center">30초 견적 상담 신청</h2>
+  <p class="lead" style="text-align:center">남겨 주신 번호로 하루 안에 문자를 드려요.</p>
+  <form id="f" novalidate>
+    <div id="fbody">
+      <div class="row">
+        <div><label class="f" for="py2">평형</label>
+          <select id="py2" name="pyeong"><option value="20평대">20평대</option><option value="30평대">30평대</option><option value="40평대">40평대</option><option value="50평 이상">50평 이상</option></select></div>
+        <div><label class="f" for="sc2">공사 범위</label>
+          <select id="sc2" name="scope"><option value="주방·욕실만">주방·욕실만</option><option value="전체 (기본 자재)" selected>전체 (기본 자재)</option><option value="전체 (고급 자재·구조 변경)">전체 (고급 자재·구조 변경)</option></select></div>
+      </div>
+      <div class="row">
+        <div><label class="f" for="nm">이름</label><input id="nm" name="name" type="text" autocomplete="name" placeholder="홍길동" required></div>
+        <div><label class="f" for="ph">휴대폰 번호</label><input id="ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required></div>
+      </div>
+      <label class="f" for="wh">공사하고 싶은 때 (선택)</label>
+      <select id="wh" name="when"><option value="">아직 못 정했어요</option><option>한 달 안</option><option>두세 달 안</option><option>반년 안</option></select>
+      <label class="f" for="mm">더 알려 주실 것 (선택)</label>
+      <textarea id="mm" name="memo" rows="2" placeholder="예: 살면서 공사하고 싶어요, 욕실 2곳"></textarea>
+      <label class="agree"><input id="ag" type="checkbox" required><span>상담을 위해 이름·연락처를 모으고 상담이 끝나면 지우는 데 동의해요.</span></label>
+      <button class="btn wide" type="submit" id="sb">상담 신청 보내기</button>
+      <div class="msg" id="msg" role="alert"></div>
+    </div>
+    <div class="done" id="done" hidden>
+      <h3>신청이 들어왔어요</h3>
+      <p id="donetext">하루 안에 문자로 같은 평형 사례와 견적 범위를 보내 드릴게요.</p>
+    </div>
+  </form>
+</div>
+</section>
+
+<div class="wrap">
+<footer>
+  <div class="maker">
+    <div><b>사장님, 이 페이지를 우리 업체 이름으로 받아 보세요</b>사례 사진·견적 범위·상담 폼까지 한 장. 신청이 들어오면 사장님 휴대폰으로 바로 알려 드려요. 비바미니마가 만든 시연 페이지예요.</div>
+    <a href="https://kmong.com/@비바미니마">제작 문의</a>
+  </div>
+  온결 인테리어 · 경기도 수원시 ○○구 ○○로 00 · 사업자등록번호 000-00-00000 · 031-000-0000<br>
+  © 2026 Vivaminima. All rights reserved.
+</footer>
+</div>
+<div class="sticky"><a class="btn wide" href="#talk">30초 견적 상담 신청</a></div>
+
+<script>
+// 받는 곳: 구글 폼 응답 주소. 업체마다 이 두 줄만 바꾼다.
+const ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSdfIjGASlNLYpObXMGu9oBixi0zcxRcneLeknMuSw-Ru-NLFA/formResponse";
+const ENTRY = "entry.1185854582";
+// 전후 비교 손잡이
+document.querySelectorAll("[data-ba]").forEach(b=>{
+  const r=b.querySelector("input"); const set=()=>b.style.setProperty("--p",r.value+"%");
+  r.addEventListener("input",set); set();
+});
+// 견적 범위 (만 원)
+const BASE={24:[2900,4200],34:[4500,6800],44:[6800,8500],54:[8500,12000]};
+const SC={part:{k:[.3,.42],t:"주방·욕실만",n:"주방 가구·상판, 욕실 방수·타일·도기 포함. 이사 없이 살면서 공사할 수 있어요."},
+          std:{k:[1,1],t:"전체 (기본 자재)",n:"철거·목공·전기·도배·바닥·주방·욕실 2곳 포함. 샷시와 확장은 따로 계산해요."},
+          high:{k:[1.35,1.6],t:"전체 (고급 자재·구조 변경)",n:"원목마루·수입 타일·붙박이 가구·벽 철거와 확장까지 포함해요."}};
+const PYT={24:"20평대",34:"30평대",44:"40평대",54:"50평 이상"};
+const fmt=v=>{v=Math.round(v/50)*50;return v>=10000?(Math.floor(v/10000)+"억"+(v%10000?" "+(v%10000).toLocaleString()+"만":"")):v.toLocaleString()+"만"};
+function calc(){
+  const py=document.querySelector("input[name=py]:checked").value, sc=document.querySelector("input[name=sc]:checked").value;
+  const [a,b]=BASE[py], s=SC[sc];
+  document.getElementById("rlabel").textContent=PYT[py]+" · "+s.t;
+  document.getElementById("rnum").textContent=fmt(a*s.k[0])+" ~ "+fmt(b*s.k[1])+" 원";
+  document.getElementById("rnote").textContent=s.n;
+  document.getElementById("py2").value=PYT[py]; document.getElementById("sc2").value=s.t;
+}
+document.querySelectorAll("input[name=py],input[name=sc]").forEach(i=>i.addEventListener("change",calc)); calc();
+// 상담 폼
+const f=document.getElementById("f"), msg=document.getElementById("msg");
+f.addEventListener("submit",async e=>{
+  e.preventDefault(); msg.textContent="";
+  const d=Object.fromEntries(new FormData(f).entries());
+  d.phone=(d.phone||"").replace(/[^0-9]/g,"");
+  if(!d.name.trim()){msg.textContent="이름을 적어 주세요.";f.name.focus();return}
+  if(!/^01[016789][0-9]{7,8}$/.test(d.phone)){msg.textContent="휴대폰 번호를 010부터 숫자로 적어 주세요.";f.phone.focus();return}
+  if(!document.getElementById("ag").checked){msg.textContent="동의 칸을 눌러 주세요.";return}
+  d.at=new Date().toISOString(); d.page=location.pathname;
+  const sb=document.getElementById("sb"); sb.disabled=true; sb.textContent="보내는 중…";
+  try{
+    if(ENDPOINT){
+      const line=[d.name.trim(),d.phone,d.pyeong,d.scope,d.when||"시기 미정",d.memo||"",d.at].join(" | ");
+      await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:new URLSearchParams({[ENTRY]:line})});
+    }else{
+      try{const k="demo_leads";const a=JSON.parse(localStorage.getItem(k)||"[]");a.push(d);localStorage.setItem(k,JSON.stringify(a))}catch(_){}
+    }
+    document.getElementById("fbody").hidden=true; document.getElementById("done").hidden=false;
+    document.getElementById("donetext").textContent=d.name.trim()+" 님, "+d.pyeong+" "+d.scope+" 조건으로 들어왔어요. 하루 안에 문자로 사례와 견적 범위를 보내 드릴게요.";
+    document.getElementById("done").scrollIntoView({block:"center"});
+  }catch(err){
+    sb.disabled=false; sb.textContent="상담 신청 보내기";
+    msg.textContent="잠깐 연결이 끊겼어요. 다시 한 번 눌러 주시거나 031-000-0000으로 전화 주세요.";
+  }
+});
+</script>
+</body>
+</html>
